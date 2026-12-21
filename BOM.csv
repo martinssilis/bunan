@@ -1,0 +1,9 @@
+Part,Type,Qty,Unit price,Line total,Link,Vendor,Funding,Notes
+Repeat Tangent Drive 1406 1500KV brushless motor,Part,2,23.70,47.40,https://sobotz.com/en/product/tangent-drive-1406-antweight-drive-motor/,SoBotz,Grant,Drive motors (replace N20s from v1)
+Repeat AM32 Dual Brushless Drive ESC,Part,1,51.00,51.00,https://sobotz.com/en/product/am32-dual-brushless-drive-esc/,SoBotz,Grant,"Drive ESC, 2-6S, 5V BEC for receiver"
+Repeat AM32 Micro ESC 25A,Part,1,24.00,24.00,https://sobotz.com/en/product/am32-micro-drive-esc/,SoBotz,Grant,"Weapon ESC, 3-4S"
+Surpass Hobby S15 1507 3250KV brushless motor,Part,1,21.50,21.50,https://rcdrone.top/products/surpass-hobby-s15-series-1504-1505-1506-1507-brushless-motor-for-3-4inch-fpv-drones,RCDrone,Grant,Weapon motor; listed as $23
+RadioMaster ER3C-i ELRS PWM receiver (LBT),Part,1,20.99,20.99,https://www.motionrc.eu/collections/newest-rc-electronics/products/radiomaster-er3ci-3-channel-elrs-lbt-pwm-receiver-hp0157-rx-er3ci-lbt,Motion RC EU,Grant,3 PWM channels
+RadioMaster Pocket ELRS (LBT),Part,1,84.99,84.99,https://iflight-rc.eu/en/products/radiomaster-pocket-radio-controller,iFlight Europe,Grant,"Remote - ELRS LBT version, not CC2500"
+GNB 450mAh 4S 80C XT30 LiPo,Part,1,13.09,13.09,https://www.rotorama.com/product/gnb-450mah-4s-80c-kratka,Rotorama,Grant,Battery
+"TOTAL (EUR, shipping + aluminium not yet included)",,,,262.97,,,,
